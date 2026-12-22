@@ -135,6 +135,7 @@
 - [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - 自托管网站监控工具，支持 HTTP 可用性、TLS 证书和域名到期检查，并提供公开状态页。
 - [Traccar](https://github.com/traccar/traccar) - GPS 实时位置追踪平台，支持上千种硬件设备与手机客户端。
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - 高颜值服务状态监控看板，支持飞书、钉钉、微信、Telegram 等渠道低延迟告警。
+- [ZeroLog Migrate](https://github.com/ZerologCH/zerolog-migrate) - 自托管 VMware ESXi 到 Proxmox VE 迁移工具，基于 Rust/Docker 支持冷迁移与免 VDDK 的 CBT 热迁移，并附带浏览器本地 WebAssembly 迁移规划器。
 
 ## 智能家居
 - [Home Assistant](https://github.com/home-assistant/core) - 开源智能家居平台，将千百种不同协议的智能设备统一接入，实现高级联动。
